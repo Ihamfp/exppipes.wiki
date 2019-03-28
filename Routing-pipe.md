@@ -18,7 +18,7 @@ When a stack reaches its destination, it is inserted in a random inventory conne
 
 Component name: `routingPipe`
 
-Note: "computer" filters and configuration is separate from the "player" one. For technical reasons (including me not knowing how to make ghost slots), they can't be cross-accessed.
+Note: For technical reasons (including me not knowing how to make ghost slots), the "computer" filters and configuration is separate from the "player" one.
 
 Methods:
  * `hasNetwork():boolean`: `true` when the pipe is connected to a network, `false` otherwise
