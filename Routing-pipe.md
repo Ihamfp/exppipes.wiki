@@ -13,3 +13,18 @@ Lookup order for destinations:
 Any pipe crafting from a routing pipe is itself a routing pipe, with extra functionality.
 
 When a stack reaches its destination, it is inserted in a random inventory connected to the pipe. if the item cannot be inserted, it is sent back to the network.
+
+## OpenComputers integration
+
+Component name: `routingPipe`
+
+Methods:
+ * `hasNetwork():boolean`: `true` when the pipe is connected to a network, `false` otherwise
+ * `getSinkConfig():...`: Returns the sink configuration. Usage: `sink = {getSinkConfig()}`
+   + Sink configuration entry fields:
+     - `string:item`: the registry name for the configured item
+     - `string:filterType`: the filter type
+     - `number:priority`: the entry priority
+ * `addSinkFilter(string:item, [integer:quantity=1, [string:filterType="DEFAULT", [integer:meta=0, [string:nbtString=""]]]]):integer`: Add a sink filter, returns filter ID.
+ * `removeSinkFilter(integer:id)`: Removes a sink filter using its ID.
+ * `clearSinkConfig()`: Completely clear the sink configuration.
