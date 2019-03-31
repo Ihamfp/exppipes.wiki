@@ -1,6 +1,6 @@
  * `D`: Default, will match if both stacks have the same item and metadata/durability.
  * `F`: Fuzzy, will match if both stacks have the same item, regardless of meta/durability
- * `S`: String, will match if both stacks have the same item, metadata and tags
+ * `S`: Strict, will match if both stacks have the same item, metadata and tags
  * `O`: Oredict, will match if both stacks have at least one common OreDictionary name
  * `OS`: Strict Oredict, will match if **all** oredict names are matching, in the same order.
  * `SH`: Shape, will match if the first word of all oredict entries match (i.e. an `ingotIron` reference will match any `ingot`)
