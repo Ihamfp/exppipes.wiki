@@ -27,6 +27,6 @@ Methods:
      - `string:item`: the registry name for the configured item
      - `string:filterType`: the filter type
      - `number:priority`: the entry priority
- * `addSinkFilter(string:item, [integer:quantity=1, [string:filterType="DEFAULT", [integer:meta=0, [string:nbtString=""]]]]):integer`: Add a sink filter, returns filter ID.
+ * `addSinkFilter(string:item, [string:filterType=\"D\", [boolean:blacklist=false, [integer:meta=0, [string:nbtString=\"\"]]]]):integer`: Add a sink filter, returns filter ID.
  * `removeSinkFilter(integer:id)`: Removes a sink filter using its ID.
  * `clearSinkConfig()`: Completely clear the sink configuration.
