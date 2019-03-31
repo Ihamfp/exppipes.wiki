@@ -8,9 +8,10 @@ Lookup order for destinations:
  * the destination set in the traveling stack *(relevant variable: `destination` in [`pipenetwork.ItemDirection`](https://github.com/Firew0lf/exppipes/blob/master/src/main/java/ihamfp/exppipes/pipenetwork/ItemDirection.java))*
  * a pipe requesting the stack, highest priority request first
  * a pipe who's filters match the item
+ * the default route, if set
  * a random direction
 
-Any pipe crafting from a routing pipe is itself a routing pipe, with extra functionality.
+Any pipe crafted from a routing pipe is itself a routing pipe, with extra functionality.
 
 When a stack reaches its destination, it is inserted in a random inventory connected to the pipe. if the item cannot be inserted, it is sent back to the network.
 
