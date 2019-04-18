@@ -12,3 +12,7 @@ To make it work, you need to:
  4) Don't forget routing pipes on every intersection ! Keep in mind that any pipe crafted from a routing pipe is itself routing.
 
 You now have a basic setup, where items are basically sent to a random chest when inserted on the network. Tinker with filters a bit, and now you have a perfectly sorted item storage !
+
+Now, you may want to fill your machines (furnaces and such) with items, even if they're now crafting, or have a continuous crafting process.
+
+To do this, connect a supplier pipe to the inventory that needs items, configure the supply filters, and wait for the items to arrive ! If your network if configured properly, it should be pretty quick.
