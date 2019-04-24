@@ -5,6 +5,8 @@
  * `OS`: Strict Oredict, will match if **all** oredict names are matching, in the same order.
  * `SH`: Shape, will match if the first word of all oredict entries match (i.e. an `ingotIron` reference will match any `ingot`)
  * `FL`: Fluid, will match if the contained fluid is the same for both stacks. Note that if the reference doesn't have fluid stored, it will never match.
+ * `E>`: Greater or equal Energy %, will match if the stack has more energy stored than the reference. Also works with GregtechCE EU, and will match only if the stack has the same tier as the reference. *available next release*
+ * `E<`: Lower or equal Energy%. *available next release*
 
 If Thaumcraft is installed:
  * `A`: Aspect, will match if both stacks have at least on common aspect
