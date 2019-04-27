@@ -16,5 +16,5 @@ If Nuclearcraft is installed:
  * `R<`: Less Radioactive
 
 If Forestry is installed:
- * `US`: Unanalyzed specimens, will match if the stack is unanalyzed and the same species/subspecies as the reference.
+ * `US`: Unanalyzed specimens, will match if the stack is unanalyzed and the same species/subspecies as the reference. (drones will match drones, saplings will match saplings...)
  * `GE`: Genetic Equal, will match if the stack is genetically identical to the reference.
