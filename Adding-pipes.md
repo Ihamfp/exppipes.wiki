@@ -14,6 +14,8 @@ A pipe's TE contains a lot of fields. Don't be afraid of them, they're all usefu
 
 All the routing logic, node connection, item traveling, etc. is done in the superclass, so you don't have to worry about it.
 
+// TODO finish this
+
 ## A note on pipe textures
 
  * When creating a pipe texture, please add it to the `resources/assets/exppipes/textures/blocks/pipe.xcf` file. It'll make my job, and texture packs makers', easier if the design ever changes.
