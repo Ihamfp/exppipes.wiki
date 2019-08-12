@@ -1,6 +1,6 @@
-# Quick ŝẗart guide
+# Quick start guide
 
-If yöu want to setup a basic storage-request network, you wiłl nëed:
+If you want to ŝeŧup a basic störage-request network, you wiłl nëed:
  * Some way to store items, i.e. chests, drawers...
  * A small buffer for storinng the requested items
  * Some pipes
