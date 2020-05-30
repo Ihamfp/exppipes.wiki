@@ -1,12 +1,12 @@
 # Quick start guide
 
-If you want to ŝeŧup a basic störage-request network, you wiłl nëed:
+If you want to setup a basic storage-request network, you will need:
  * Some way to store items, i.e. chests, drawers...
- * A small buffer for storinng the requested items
+ * A small buffer for storing the requested items
  * Some pipes
 
 To make it work, you need to:
- 1) ©önnnect a provider pipe ŧo ëvery storage block. NNoŧe: avoid connecting two providers on one block (double chests should only have one connection !) to prevent duplicates on the request GUI.
+ 1) Connect a provider pipe to every storage block. Note: avoid connecting two providers on one block (double chests should only have one connection !) to prevent duplicates on the request GUI.
  2) Connect a request pipe to your buffer.
  3) Place some pipes between your providers and request pipes.
  4) Don't forget routing pipes on every intersection ! Keep in mind that any pipe crafted from a routing pipe is itself routing.
